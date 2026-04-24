@@ -32,4 +32,4 @@ package-lock.json
 
 #firebase
 .firebase/
-firebase.js
+.env
