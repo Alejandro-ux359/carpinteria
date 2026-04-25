@@ -4,17 +4,17 @@ const Banner = () => {
   return (
     <section className="banner">
       <div className="banner__overlay" />
+      <img src="/logo/logomf.svg" alt="Logo" className="banner__logo" />
       <div className="banner__content">
         <span className="banner__badge">Artesanía en Madera</span>
         <h1 className="banner__title">
-          Muebles Hechos a Mano
+          Hechos a Mano
           <br />
           <span className="banner__title--accent">con Alma y Tradición</span>
         </h1>
         <p className="banner__subtitle">
-          Cada pieza es única. Fabricamos muebles de madera maciza con técnicas
-          artesanales transmitidas por generaciones. Diseño, calidad y
-          calidez para tu hogar.
+          Creamos piezas únicas de madera con técnicas artesanales. Llaveros,
+          portaobjetos, repisas y más. Diseño funcional que embellece tu hogar.
         </p>
         <div className="banner__actions">
           <Link to="/productos" className="banner__btn banner__btn--primary">
@@ -26,7 +26,7 @@ const Banner = () => {
             rel="noopener noreferrer"
             className="banner__btn banner__btn--secondary"
           >
-            Cotizar por WhatsApp
+            Ir a WhatsApp
           </a>
         </div>
       </div>

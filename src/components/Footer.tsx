@@ -10,16 +10,27 @@ const Footer = () => {
         <div className="footer__brand">
           <h3 className="footer__logo">Carpintería Artesanal</h3>
           <p className="footer__tagline">
-            Muebles hechos a mano con maderas de la más alta calidad.
-            Tradición, diseño y pasión en cada pieza.
+            Creamos piezas únicas de madera con técnicas artesanales. Llaveros,
+            portaobjetos, repisas y más. Diseño funcional que embellece tu
+            hogar.
           </p>
         </div>
         <div className="footer__links">
           <div className="footer__col">
             <h4 className="footer__col-title">Navegación</h4>
             <ul>
-              <li><Link to="/productos">Productos</Link></li>
-              <li><a href={`https://wa.me/${whatsappNumber}`} target="_blank" rel="noopener noreferrer">Contacto</a></li>
+              <li>
+                <Link to="/productos">Productos</Link>
+              </li>
+              <li>
+                <a
+                  href={`https://wa.me/${whatsappNumber}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Contacto
+                </a>
+              </li>
             </ul>
           </div>
           <div className="footer__col">
@@ -42,7 +53,10 @@ const Footer = () => {
         </div>
       </div>
       <div className="footer__bottom">
-        <p>&copy; {currentYear} Carpintería Artesanal. Todos los derechos reservados.</p>
+        <p>
+          &copy; {currentYear} Carpintería Artesanal. Todos los derechos
+          reservados.
+        </p>
       </div>
     </footer>
   );

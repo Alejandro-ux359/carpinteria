@@ -2,7 +2,6 @@ import { useState } from "react";
 import type { Product } from "../types";
 import StarRating from "./StartRaiting";
 
-
 interface ProductModalProps {
   product: Product | null;
   onClose: () => void;
@@ -14,11 +13,7 @@ const ProductModal = ({ product, onClose }: ProductModalProps) => {
   if (!product) return null;
 
   return (
-    <ProductModalContent
-      product={product}
-      onClose={onClose}
-      key={product.id}
-    />
+    <ProductModalContent product={product} onClose={onClose} key={product.id} />
   );
 };
 
@@ -33,7 +28,6 @@ const ProductModalContent = ({
   const [rating, setRating] = useState(product.rating);
   const [isAnimating, setIsAnimating] = useState(false);
 
-  // Se ejecuta una sola vez al montar (cada producto nuevo = montaje nuevo por el key)
   if (!isAnimating) {
     setTimeout(() => setIsAnimating(true), 10);
   }
@@ -48,8 +42,24 @@ const ProductModalContent = ({
     }
   };
 
+  const images = product.images ?? [];
+  const hasSubImages = images.length > 0;
+  const currentSrc = hasSubImages ? images[selectedImage].src : product.image;
+  const currentTitle = hasSubImages
+    ? images[selectedImage].title
+    : product.title;
+  const currentPrice = hasSubImages
+    ? images[selectedImage].price
+    : product.price;
+  const currentCategory = hasSubImages
+    ? images[selectedImage].category
+    : product.category;
+  const currentDescription = hasSubImages
+    ? images[selectedImage].longDescription
+    : product.longDescription;
+
   const message = encodeURIComponent(
-    `Hola, estoy interesado en: *${product.title}* ($${product.price}). ¿Podrian darme más información?`
+    `Hola, estoy interesado en: *${currentTitle}* ($${currentPrice}). ¿Podrian darme más información?`,
   );
   const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
 
@@ -64,7 +74,14 @@ const ProductModalContent = ({
         onTransitionEnd={handleTransitionEnd}
       >
         <button className="product-modal__close" onClick={onClose}>
-          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2.5">
+          <svg
+            viewBox="0 0 24 24"
+            width="24"
+            height="24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2.5"
+          >
             <line x1="18" y1="6" x2="6" y2="18" />
             <line x1="6" y1="6" x2="18" y2="18" />
           </svg>
@@ -72,19 +89,19 @@ const ProductModalContent = ({
 
         <div className="product-modal__gallery">
           <img
-            src={product.images[selectedImage]}
-            alt={product.title}
+            src={currentSrc}
+            alt={currentTitle}
             className="product-modal__main-image"
           />
-          {product.images.length > 1 && (
+          {hasSubImages && images.length > 1 && (
             <div className="product-modal__thumbs">
-              {product.images.map((img, i) => (
+              {images.map((sub, i) => (
                 <button
                   key={i}
                   className={`product-modal__thumb ${i === selectedImage ? "product-modal__thumb--active" : ""}`}
                   onClick={() => setSelectedImage(i)}
                 >
-                  <img src={img} alt={`${product.title} ${i + 1}`} />
+                  <img src={sub.src} alt={sub.title} />
                 </button>
               ))}
             </div>
@@ -92,10 +109,10 @@ const ProductModalContent = ({
         </div>
 
         <div className="product-modal__info">
-          <span className="product-modal__category">{product.category}</span>
-          <h2 className="product-modal__title">{product.title}</h2>
-          <p className="product-modal__price">${product.price}</p>
-          <p className="product-modal__description">{product.longDescription}</p>
+          <span className="product-modal__category">{currentCategory}</span>
+          <h2 className="product-modal__title">{currentTitle}</h2>
+          <p className="product-modal__price">${currentPrice}</p>
+          <p className="product-modal__description">{currentDescription}</p>
           <StarRating
             rating={rating}
             reviews={product.reviews}
