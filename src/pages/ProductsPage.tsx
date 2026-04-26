@@ -1,5 +1,6 @@
 import { useState, useMemo } from "react";
 import BannerSimple from "../components/BannerSimple";
+import SearchBar from "../components/SearchBar";
 import FilterPanel from "../components/FilterPanel";
 import ProductCard from "../components/ProductCard";
 import ProductModal from "../components/ProductModal";
@@ -13,19 +14,29 @@ const ProductsPage = () => {
   const [minRating, setMinRating] = useState(0);
   const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
+  const [searchTerm, setSearchTerm] = useState("");
 
   const filtered = useMemo(() => {
     return products.filter((p) => {
       const matchCategory = category === "Todas" || p.category === category;
       const matchPrice = p.price >= priceRange[0] && p.price <= priceRange[1];
       const matchRating = p.rating >= minRating;
-      return matchCategory && matchPrice && matchRating;
+
+      const matchSearch = searchTerm
+        ? p.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
+          p.shortDescription.toLowerCase().includes(searchTerm.toLowerCase()) ||
+          p.longDescription.toLowerCase().includes(searchTerm.toLowerCase()) ||
+          p.category.toLowerCase().includes(searchTerm.toLowerCase())
+        : true;
+
+      return matchCategory && matchPrice && matchRating && matchSearch;
     });
-  }, [category, priceRange, minRating]);
+  }, [category, priceRange, minRating, searchTerm]);
 
   return (
     <>
       <BannerSimple />
+      <SearchBar onSearch={setSearchTerm} />
       <div className="products-layout">
         <FilterPanel
           selectedCategory={category}

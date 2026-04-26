@@ -222,6 +222,98 @@ img {
   background: rgba(255, 255, 255, 0.4);
 }
 
+
+
+/* Logo clicable */
+.banner-simple__logo-link {
+  position: absolute;
+  top: 1rem;
+  left: 1.5rem;
+  z-index: 1;
+  cursor: pointer;
+}
+
+.banner-simple__logo {
+  width: 80px;
+  height: auto;
+  transition: transform 0.2s ease;
+}
+
+.banner-simple__logo-link:hover .banner-simple__logo {
+  transform: scale(1.05);
+}
+
+/* Botón flotante volver al home */
+.back-to-home {
+  position: fixed;
+  bottom: 7rem;
+  right: 1.5rem;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 50%;
+  box-shadow: 0 4px 16px rgba(200, 113, 61, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.back-to-home:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 24px rgba(200, 113, 61, 0.5);
+  background: var(--accent-dark);
+  color: #fff;
+}
+
+.back-to-home__tooltip {
+  position: absolute;
+  right: calc(100% + 10px);
+  top: 50%;
+  transform: translateY(-50%);
+  background: var(--bg-dark);
+  color: var(--text-on-dark);
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+  box-shadow: var(--shadow-md);
+}
+
+.back-to-home:hover .back-to-home__tooltip {
+  opacity: 1;
+}
+
+
+.banner-simple__whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding: 0.65rem 1.5rem;
+  background: var(--whatsapp);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.85rem;
+  border-radius: var(--radius-sm);
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.banner-simple__whatsapp:hover {
+  background: var(--whatsapp-dark);
+  transform: translateY(-2px);
+  color: #fff;
+}
+
+
+
 @keyframes bannerFadeIn {
   from {
     opacity: 0;
@@ -237,6 +329,100 @@ img {
   0%, 100% { transform: translateX(-50%) translateY(0); }
   50% { transform: translateX(-50%) translateY(8px); }
 }
+
+/* ═══════════════════════════════════════
+   SEARCH BAR
+   ═══════════════════════════════════════ */
+
+.search-section {
+  max-width: 1200px;
+  margin: 2rem auto 0;
+  padding: 0 2rem;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 0.75rem 1.25rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-bar:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(200, 113, 61, 0.1);
+}
+
+.search-bar__icon {
+  flex-shrink: 0;
+  color: var(--text-muted);
+}
+
+.search-bar__input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: none;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-primary);
+}
+
+.search-bar__input::placeholder {
+  color: var(--text-muted);
+}
+
+.search-bar__clear {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 50%;
+  background: var(--surface-hover);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.search-bar__clear:hover {
+  background: var(--border);
+}
+
+.search-section__hint {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.search-section__link {
+  color: var(--accent);
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.search-section__link:hover {
+  color: var(--accent-dark);
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .search-section {
+    padding: 0 1rem;
+  }
+
+  .search-bar__input {
+    font-size: 0.9rem;
+  }
+}
+
+
 
 
 /* ═══════════════════════════════════════
