@@ -4,7 +4,7 @@ const WHATSAPP_NUMBER = "5356877959";
 
 const BannerSimple = () => {
   const message = encodeURIComponent(
-    "Hola, me gustaría obtener más información sobre sus productos."
+    "Hola, me gustaría obtener más información sobre sus productos.",
   );
   const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
 
@@ -14,21 +14,27 @@ const BannerSimple = () => {
         src="/banner/bannerSimple.webp"
         alt="Catálogo de carpintería"
         className="banner-simple__image"
+        width="1920"
+        height="340"
+        fetchPriority="high"
       />
+
       <div className="banner-simple__overlay" />
       <Link to="/" className="banner-simple__logo-link">
         <img
           src="/logo/logomf.webp"
           alt="Logo"
           className="banner-simple__logo"
+          width="80"
+          height="80"
         />
       </Link>
       <div className="banner-simple__content">
         <span className="banner-simple__badge">Catálogo Completo</span>
         <h1 className="banner-simple__title">Nuestros Productos</h1>
         <p className="banner-simple__subtitle">
-          Explora nuestra colección completa de artículos artesanales.
-          Cada pieza es única, fabricada a mano con maderas seleccionadas.
+          Explora nuestra colección completa de artículos artesanales. Cada
+          pieza es única, fabricada a mano con maderas seleccionadas.
         </p>
         <a
           href={whatsappUrl}

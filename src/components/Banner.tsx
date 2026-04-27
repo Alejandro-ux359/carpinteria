@@ -4,7 +4,7 @@ const WHATSAPP_NUMBER = "5356877959";
 
 const Banner = () => {
   const message = encodeURIComponent(
-    "Hola, me gustaría obtener más información sobre sus productos."
+    "Hola, me gustaría obtener más información sobre sus productos.",
   );
   const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
 
@@ -16,6 +16,9 @@ const Banner = () => {
           src="/logo/logomf.webp"
           alt="Logo"
           className="banner__logo"
+          width="110"
+          height="110"
+          fetchPriority="high"
         />
       </Link>
       <div className="banner__content">
@@ -26,9 +29,8 @@ const Banner = () => {
           <span className="banner__title--accent">con Alma y Tradición</span>
         </h1>
         <p className="banner__subtitle">
-          Creamos piezas únicas de madera con técnicas artesanales.
-          Llaveros, portaobjetos, repisas y más. Diseño funcional
-          que embellece tu hogar.
+          Creamos piezas únicas de madera con técnicas artesanales. Llaveros,
+          portaobjetos, repisas y más. Diseño funcional que embellece tu hogar.
         </p>
         <div className="banner__actions">
           <Link to="/productos" className="banner__btn banner__btn--primary">

@@ -92,6 +92,9 @@ const ProductModalContent = ({
             src={currentSrc}
             alt={currentTitle}
             className="product-modal__main-image"
+            width="400"
+            height="400"
+            decoding="async"
           />
           {hasSubImages && images.length > 1 && (
             <div className="product-modal__thumbs">
@@ -101,7 +104,14 @@ const ProductModalContent = ({
                   className={`product-modal__thumb ${i === selectedImage ? "product-modal__thumb--active" : ""}`}
                   onClick={() => setSelectedImage(i)}
                 >
-                  <img src={sub.src} alt={sub.title} />
+                  <img
+                    src={sub.src}
+                    alt={sub.title}
+                    width="60"
+                    height="60"
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </button>
               ))}
             </div>

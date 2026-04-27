@@ -14,7 +14,7 @@ const ProductCard = memo(({ product, index, onSelect }: ProductCardProps) => {
   const [rating, setRating] = useState(product.rating);
 
   const message = encodeURIComponent(
-    `Hola, estoy interesado en: *${product.title}* ($${product.price}). ¿Podrian darme más información?`
+    `Hola, estoy interesado en: *${product.title}* ($${product.price}). ¿Podrian darme más información?`,
   );
   const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
 
@@ -30,7 +30,11 @@ const ProductCard = memo(({ product, index, onSelect }: ProductCardProps) => {
           alt={product.title}
           className="product-card__image"
           loading="lazy"
+          decoding="async"
+          width="400"
+          height="400"
         />
+
         <span className="product-card__price">${product.price}</span>
       </div>
       <div className="product-card__body">

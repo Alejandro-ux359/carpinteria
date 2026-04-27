@@ -546,7 +546,9 @@ img {
   display: flex;
   flex-direction: column;
   cursor: pointer;
+  will-change: transform;
 }
+
 
 .product-card:hover {
   transform: translateY(-6px);
