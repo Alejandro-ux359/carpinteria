@@ -1,5 +1,14 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
+
+// Fuentes locales (sin dependencia de Google Fonts)
+import "@fontsource/playfair-display/400.css";
+import "@fontsource/playfair-display/600.css";
+import "@fontsource/playfair-display/700.css";
+import "@fontsource/dm-sans/400.css";
+import "@fontsource/dm-sans/500.css";
+import "@fontsource/dm-sans/600.css";
+
 import "./index.css";
 import App from "./App";
 
