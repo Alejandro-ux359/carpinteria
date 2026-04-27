@@ -10,14 +10,21 @@ const Banner = () => {
 
   return (
     <section className="banner">
-      <img
-        src="/banner/bannerHome.webp"
-        alt="Artesanía en madera"
-        className="banner__image"
-        width="1920"
-        height="1080"
-        fetchPriority="high"
-      />
+      <picture>
+        <source
+          media="(max-width: 768px)"
+          srcSet="/banner/bannerHome-mobile.webp"
+        />
+        <img
+          src="/banner/bannerHome.webp"
+          alt="Artesanía en madera"
+          className="banner__image"
+          width="1920"
+          height="1080"
+          fetchPriority="high"
+        />
+      </picture>
+
       <div className="banner__overlay" />
       <Link to="/" className="banner__logo-link">
         <img

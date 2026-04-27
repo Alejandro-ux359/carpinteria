@@ -67,49 +67,45 @@ async function convertirCarpeta(carpeta) {
   }
 }
 
-// Convertir SVG con imágenes embebidas a WebP
+// Convertir SVG con imágenes embebidas a WebP (desktop + mobile)
 async function convertirSVGs() {
   const svgArchivos = [
-    "public/banner/bannerHome.svg",
-    "public/banner/bannerSimple.svg",
-    "public/logo/logomf.svg",
+    { ruta: "public/banner/bannerHome.svg", anchoDesktop: 1920, anchoMobile: 640 },
+    { ruta: "public/banner/bannerSimple.svg", anchoDesktop: 1920, anchoMobile: 640 },
+    { ruta: "public/logo/logomf.svg", anchoDesktop: 200, anchoMobile: 100 },
   ];
 
   console.log("🖼️  Convirtiendo SVG con imágenes embebidas...\n");
 
-  for (const ruta of svgArchivos) {
+  for (const { ruta, anchoDesktop, anchoMobile } of svgArchivos) {
     const nombreSinExt = ruta.replace(".svg", "");
-    const rutaWebP = `${nombreSinExt}.webp`;
 
-    // Si ya existe el WebP, saltar
-    if (await archivoExiste(rutaWebP)) {
-      console.log(`⏭️  Ya existe: ${rutaWebP}`);
-      continue;
-    }
+    for (const [sufijo, ancho] of [["", anchoDesktop], ["-mobile", anchoMobile]]) {
+      const rutaWebP = `${nombreSinExt}${sufijo}.webp`;
 
-    try {
-      const infoOriginal = await stat(ruta);
-      const tamanoOriginal = (infoOriginal.size / 1024 / 1024).toFixed(2);
+      if (await archivoExiste(rutaWebP)) {
+        console.log(`⏭️  Ya existe: ${rutaWebP}`);
+        continue;
+      }
 
-      await sharp(ruta)
-        .resize(1920) // ancho máximo para banners
-        .webp({ quality: calidad })
-        .toFile(rutaWebP);
+      try {
+        await sharp(ruta)
+          .resize(ancho)
+          .webp({ quality: 75 })
+          .toFile(rutaWebP);
 
-      const infoWebP = await stat(rutaWebP);
-      const tamanoWebP = (infoWebP.size / 1024 / 1024).toFixed(2);
-      const ahorro = ((1 - infoWebP.size / infoOriginal.size) * 100).toFixed(0);
-
-      console.log(
-        `✅ ${ruta} → ${rutaWebP}  |  ${tamanoOriginal} MB → ${tamanoWebP} MB  |  -${ahorro}%`
-      );
-    } catch (err) {
-      console.log(`❌ Error con ${ruta}: ${err.message}`);
+        const info = await stat(rutaWebP);
+        const tamano = (info.size / 1024).toFixed(1);
+        console.log(`✅ ${rutaWebP}  |  ${tamano} KB`);
+      } catch (err) {
+        console.log(`❌ Error con ${ruta}: ${err.message}`);
+      }
     }
   }
 
   console.log("");
 }
+
 
 async function main() {
   console.log("🔄 Convirtiendo imágenes a WebP...\n");

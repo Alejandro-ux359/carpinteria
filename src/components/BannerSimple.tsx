@@ -10,14 +10,20 @@ const BannerSimple = () => {
 
   return (
     <section className="banner-simple">
-      <img
-        src="/banner/bannerSimple.webp"
-        alt="Catálogo de carpintería"
-        className="banner-simple__image"
-        width="1920"
-        height="340"
-        fetchPriority="high"
-      />
+      <picture>
+        <source
+          media="(max-width: 768px)"
+          srcSet="/banner/bannerSimple-mobile.webp"
+        />
+        <img
+          src="/banner/bannerSimple.webp"
+          alt="Catálogo de carpintería"
+          className="banner-simple__image"
+          width="1920"
+          height="340"
+          fetchPriority="high"
+        />
+      </picture>
 
       <div className="banner-simple__overlay" />
       <Link to="/" className="banner-simple__logo-link">
