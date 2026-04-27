@@ -44,9 +44,11 @@ const Banner = () => {
           <span className="banner__title--accent">con Alma y Tradición</span>
         </h1>
         <p className="banner__subtitle">
-          Creamos piezas únicas de madera con técnicas artesanales. Llaveros,
-          portaobjetos, repisas y más. Diseño funcional que embellece tu hogar.
+          Artesanía en madera fina hecha a mano con técnicas tradicionales.
+          Llaveros, repisas, portaobjetos y decoración artesanal. Diseño
+          funcional de carpintería que embellece tu hogar.
         </p>
+
         <div className="banner__actions">
           <Link to="/productos" className="banner__btn banner__btn--primary">
             Ver Productos
