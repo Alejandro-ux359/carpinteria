@@ -1,10 +1,23 @@
 import { Link } from "react-router-dom";
 
+const WHATSAPP_NUMBER = "5356877959";
+
 const Banner = () => {
+  const message = encodeURIComponent(
+    "Hola, me gustaría obtener más información sobre sus productos."
+  );
+  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
+
   return (
     <section className="banner">
       <div className="banner__overlay" />
-      <img src="/logo/logomf.svg" alt="Logo" className="banner__logo" />
+      <Link to="/" className="banner__logo-link">
+        <img
+          src="/logo/logomf.svg"
+          alt="Logo"
+          className="banner__logo"
+        />
+      </Link>
       <div className="banner__content">
         <span className="banner__badge">Artesanía en Madera</span>
         <h1 className="banner__title">
@@ -13,15 +26,16 @@ const Banner = () => {
           <span className="banner__title--accent">con Alma y Tradición</span>
         </h1>
         <p className="banner__subtitle">
-          Creamos piezas únicas de madera con técnicas artesanales. Llaveros,
-          portaobjetos, repisas y más. Diseño funcional que embellece tu hogar.
+          Creamos piezas únicas de madera con técnicas artesanales.
+          Llaveros, portaobjetos, repisas y más. Diseño funcional
+          que embellece tu hogar.
         </p>
         <div className="banner__actions">
           <Link to="/productos" className="banner__btn banner__btn--primary">
             Ver Productos
           </Link>
           <a
-            href={`https://wa.me/5356877959`}
+            href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="banner__btn banner__btn--secondary"
