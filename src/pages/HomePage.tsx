@@ -1,13 +1,19 @@
+import { lazy, Suspense } from "react";
 import Banner from "../components/Banner";
-import ProductGrid from "../components/ProductGrid";
-import Footer from "../components/Footer";
+
+const ProductGrid = lazy(() => import("../components/ProductGrid"));
+const Footer = lazy(() => import("../components/Footer"));
 
 const HomePage = () => {
   return (
     <>
       <Banner />
-      <ProductGrid />
-      <Footer />
+      <Suspense fallback={null}>
+        <ProductGrid />
+      </Suspense>
+      <Suspense fallback={null}>
+        <Footer />
+      </Suspense>
     </>
   );
 };

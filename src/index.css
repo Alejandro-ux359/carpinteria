@@ -81,12 +81,9 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-image: url("/banner/bannerHome.webp");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
   overflow: hidden;
 }
+
 
 .banner::before {
   content: "";
@@ -106,6 +103,17 @@ img {
   );
   z-index: 0;
 }
+
+/* Imagen de fondo del banner como <img> */
+.banner__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
 
 .banner__logo-link {
   position: absolute;
