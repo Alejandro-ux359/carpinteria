@@ -7,10 +7,10 @@ export const products: Product[] = [
     shortDescription: "Llavero artesanal con diseño de hogar.",
     longDescription:
       "Llavero tallado a mano en madera de cedro. Diseño exclusivo con forma de casa. Acabado natural con cera protectora. Incluye anillo de acero inoxidable.",
-    image: "/products/llaveroHome.png",
+    image: "/products/llaveroHome.webp",
     images: [
       {
-        src: "/products/llaveroHome.png",
+        src: "/products/llaveroHome.webp",
         title: "Llavero Home",
         shortDescription: "Diseño clásico de hogar.",
         longDescription:
@@ -19,7 +19,7 @@ export const products: Product[] = [
         category: "Llaveros",
       },
       {
-        src: "/products/llaveroCoffee.png",
+        src: "/products/llaveroCoffee.webp",
         title: "Llavero Coffee",
         shortDescription: "Para amantes del café.",
         longDescription:
@@ -28,7 +28,7 @@ export const products: Product[] = [
         category: "Llaveros",
       },
       {
-        src: "/products/llaveroCasa.png",
+        src: "/products/llaveroCasa.webp",
         title: "Llavero Casa",
         shortDescription: "Miniatura de casa rústica.",
         longDescription:
@@ -37,7 +37,7 @@ export const products: Product[] = [
         category: "Llaveros",
       },
       {
-        src: "/products/llaveroBuho.png",
+        src: "/products/llaveroBuho.webp",
         title: "Llavero Búho",
         shortDescription: "Búho artesanal en madera.",
         longDescription:
@@ -57,10 +57,10 @@ export const products: Product[] = [
     shortDescription: "Acabado envejecido con resina epóxica de alta calidad.",
     longDescription:
       "Mesa de centro con acabado envejecido. Madera de pino tratado con resina epóxica. Perfecta para salas y espacios de estar. Dimensiones: 120cm x 60cm x 45cm.",
-    image: "/products/estante.png",
+    image: "/products/estante.webp",
     images: [
       {
-        src: "/products/estante.png",
+        src: "/products/estante.webp",
         title: "Llavero Home",
         shortDescription: "Diseño clásico de hogar.",
         longDescription:
@@ -69,7 +69,7 @@ export const products: Product[] = [
         category: "Llaveros",
       },
       {
-        src: "/products/subestantecorazon.png",
+        src: "/products/subestantecorazon.webp",
         title: "Llavero Home",
         shortDescription: "Diseño clásico de hogar.",
         longDescription:
@@ -90,7 +90,7 @@ export const products: Product[] = [
       "Compacta en nogal americano, ideal para espacios reducidos.",
     longDescription:
       "Mesa auxiliar compacta en nogal americano. Acabado al óleo natural que resalta las vetas. Peso: 8kg. Dimensiones: 50cm x 50cm x 55cm.",
-    image: "/products/portaCuchillo.png",
+    image: "/products/portaCuchillo.webp",
     rating: 4.3,
     reviews: 12,
     price: 120,
@@ -103,7 +103,7 @@ export const products: Product[] = [
       "Resistente a la intemperie con cedro rojo y tratamiento UV.",
     longDescription:
       "Mesa de exterior resistente a la intemperie. Cedro rojo con tratamiento UV. Capacidad de 6 personas. Dimensiones: 150cm x 90cm x 75cm.",
-    image: "/products/portavino.png",
+    image: "/products/portavino.webp",
 
     rating: 4.6,
     reviews: 15,
@@ -116,10 +116,10 @@ export const products: Product[] = [
     shortDescription: "Mecanismo oculto, capacidad de 6 a 10 personas.",
     longDescription:
       "Mesa extensible con mecanismo oculto. Roble macizo con acabado lacado. Dimensiones cerrada: 160cm x 90cm. Extendida: 220cm x 90cm.",
-    image: "/products/repisa.png",
+    image: "/products/repisa.webp",
     images: [
       {
-        src: "/products/repisa.png",
+        src: "/products/repisa.webp",
         title: "Escritorio con Estantería",
         shortDescription: "Con estantería superior.",
         longDescription:
@@ -128,7 +128,7 @@ export const products: Product[] = [
         category: "Mesas",
       },
       {
-        src: "/products/subRepisa.png",
+        src: "/products/subRepisa.webp",
         title: "Escritorio Ejecutivo",
         shortDescription: "Caoba satinado.",
         longDescription:
@@ -137,7 +137,7 @@ export const products: Product[] = [
         category: "Mesas",
       },
       {
-        src: "/products/subRepisa1.png",
+        src: "/products/subRepisa1.webp",
         title: "Escritorio Compacto",
         shortDescription: "Versión reducida.",
         longDescription:
@@ -157,7 +157,7 @@ export const products: Product[] = [
     shortDescription: "Caoba con acabado satinado y cajones ocultos.",
     longDescription:
       "Escritorio amplio con cajones ocultos. Madera de caoba con acabado satinado. 3 cajones con guías metálicas. Dimensiones: 140cm x 70cm x 76cm.",
-    image: "/products/tostonesRellenos.png",
+    image: "/products/tostonesRellenos.webp",
     rating: 4.7,
     reviews: 20,
     price: 520,
@@ -169,7 +169,7 @@ export const products: Product[] = [
     shortDescription: "Diseño limpio con un cajón y repisa inferior.",
     longDescription:
       "Mesa de noche con diseño limpio. Un cajón y repisa inferior. Madera de pino con acabado natural. Dimensiones: 45cm x 35cm x 50cm.",
-    image: "/products/tostones.png",
+    image: "/products/tostones.webp",
     rating: 4.4,
     reviews: 9,
     price: 95,
@@ -181,10 +181,10 @@ export const products: Product[] = [
     shortDescription: "Multifuncional, perfecta para espacios pequeños.",
     longDescription:
       "Mesa plegable multifuncional. Se pliega completamente. Pino tratado con acabado mate. Abierta: 100cm x 60cm x 75cm. Plegada: 100cm x 60cm x 8cm.",
-    image: "/products/portaMovilCorazon.png",
+    image: "/products/portaMovilCorazon.webp",
     images: [
       {
-        src: "/products/portaMovilCorazon.png",
+        src: "/products/portaMovilCorazon.webp",
         title: "Mesa Plegable Estándar",
         shortDescription: "Tamaño estándar.",
         longDescription:
@@ -193,7 +193,7 @@ export const products: Product[] = [
         category: "Mesas",
       },
       {
-        src: "/products/portaMovil2Corazon.png",
+        src: "/products/portaMovil2Corazon.webp",
         title: "Mesa Plegable Grande",
         shortDescription: "Tamaño familiar.",
         longDescription:
@@ -213,7 +213,7 @@ export const products: Product[] = [
     shortDescription: "Llavero artesanal con diseño de hogar.",
     longDescription:
       "Llavero tallado a mano en madera de cedro. Diseño exclusivo con forma de casa. Acabado natural con cera protectora. Incluye anillo de acero inoxidable.",
-    image: "/products/bandejaComida.png",
+    image: "/products/bandejaComida.webp",
     rating: 4.8,
     reviews: 24,
     price: 15,
@@ -225,10 +225,10 @@ export const products: Product[] = [
     shortDescription: "Acabado envejecido con resina epóxica de alta calidad.",
     longDescription:
       "Mesa de centro con acabado envejecido. Madera de pino tratado con resina epóxica. Perfecta para salas y espacios de estar. Dimensiones: 120cm x 60cm x 45cm.",
-    image: "/products/cortinero.png",
+    image: "/products/cortinero.webp",
     images: [
       {
-        src: "/products/cortinero.png",
+        src: "/products/cortinero.webp",
         title: "Llavero Home",
         shortDescription: "Diseño clásico de hogar.",
         longDescription:
@@ -237,7 +237,7 @@ export const products: Product[] = [
         category: "Llaveros",
       },
       {
-        src: "/products/cortinero1.png",
+        src: "/products/cortinero1.webp",
         title: "Llavero Home",
         shortDescription: "Diseño clásico de hogar.",
         longDescription:
@@ -258,11 +258,11 @@ export const products: Product[] = [
       "Compacta en nogal americano, ideal para espacios reducidos.",
     longDescription:
       "Mesa auxiliar compacta en nogal americano. Acabado al óleo natural que resalta las vetas. Peso: 8kg. Dimensiones: 50cm x 50cm x 55cm.",
-    image: "/products/cortinerodeadorno.png",
+    image: "/products/cortinerodeadorno.webp",
     rating: 4.3,
     images: [
       {
-        src: "/products/cortinerodeadorno.png",
+        src: "/products/cortinerodeadorno.webp",
         title: "Llavero Home",
         shortDescription: "Diseño clásico de hogar.",
         longDescription:
@@ -271,7 +271,7 @@ export const products: Product[] = [
         category: "Llaveros",
       },
       {
-        src: "/products/cortinerodeadorno1.png",
+        src: "/products/cortinerodeadorno1.webp",
         title: "Llavero Home",
         shortDescription: "Diseño clásico de hogar.",
         longDescription:
@@ -291,10 +291,10 @@ export const products: Product[] = [
       "Resistente a la intemperie con cedro rojo y tratamiento UV.",
     longDescription:
       "Mesa de exterior resistente a la intemperie. Cedro rojo con tratamiento UV. Capacidad de 6 personas. Dimensiones: 150cm x 90cm x 75cm.",
-    image: "/products/cortineroHoja.png",
+    image: "/products/cortineroHoja.webp",
     images: [
       {
-        src: "/products/cortineroHoja.png",
+        src: "/products/cortineroHoja.webp",
         title: "Llavero Home",
         shortDescription: "Diseño clásico de hogar.",
         longDescription:
@@ -303,7 +303,7 @@ export const products: Product[] = [
         category: "Llaveros",
       },
       {
-        src: "/products/cortineroHoja1.png",
+        src: "/products/cortineroHoja1.webp",
         title: "Llavero Home",
         shortDescription: "Diseño clásico de hogar.",
         longDescription:
@@ -323,7 +323,7 @@ export const products: Product[] = [
     shortDescription: "Mecanismo oculto, capacidad de 6 a 10 personas.",
     longDescription:
       "Mesa extensible con mecanismo oculto. Roble macizo con acabado lacado. Dimensiones cerrada: 160cm x 90cm. Extendida: 220cm x 90cm.",
-    image: "/products/hiloAguja.png",
+    image: "/products/hiloAguja.webp",
 
     rating: 4.9,
     reviews: 31,
@@ -336,11 +336,11 @@ export const products: Product[] = [
     shortDescription: "Caoba con acabado satinado y cajones ocultos.",
     longDescription:
       "Escritorio amplio con cajones ocultos. Madera de caoba con acabado satinado. 3 cajones con guías metálicas. Dimensiones: 140cm x 70cm x 76cm.",
-    image: "/products/portaMovil.png",
+    image: "/products/portaMovil.webp",
     rating: 4.7,
     images: [
       {
-        src: "/products/portaMovil.png",
+        src: "/products/portaMovil.webp",
         title: "Llavero Home",
         shortDescription: "Diseño clásico de hogar.",
         longDescription:
@@ -349,7 +349,7 @@ export const products: Product[] = [
         category: "Llaveros",
       },
       {
-        src: "/products/portaMovil1.png",
+        src: "/products/portaMovil1.webp",
         title: "Llavero Home",
         shortDescription: "Diseño clásico de hogar.",
         longDescription:
@@ -368,7 +368,7 @@ export const products: Product[] = [
     shortDescription: "Diseño limpio con un cajón y repisa inferior.",
     longDescription:
       "Mesa de noche con diseño limpio. Un cajón y repisa inferior. Madera de pino con acabado natural. Dimensiones: 45cm x 35cm x 50cm.",
-    image: "/products/portamovilVacio.png",
+    image: "/products/portamovilVacio.webp",
     rating: 4.4,
     reviews: 9,
     price: 95,
@@ -380,10 +380,10 @@ export const products: Product[] = [
     shortDescription: "Multifuncional, perfecta para espacios pequeños.",
     longDescription:
       "Mesa plegable multifuncional. Se pliega completamente. Pino tratado con acabado mate. Abierta: 100cm x 60cm x 75cm. Plegada: 100cm x 60cm x 8cm.",
-    image: "/products/portaVinodetras.png",
+    image: "/products/portaVinodetras.webp",
     images: [
       {
-        src: "/products/portaVinodetras.png",
+        src: "/products/portaVinodetras.webp",
         title: "Mesa Plegable Estándar",
         shortDescription: "Tamaño estándar.",
         longDescription:
@@ -392,7 +392,7 @@ export const products: Product[] = [
         category: "Mesas",
       },
       {
-        src: "/products/portaVino1.png",
+        src: "/products/portaVino1.webp",
         title: "Mesa Plegable Grande",
         shortDescription: "Tamaño familiar.",
         longDescription:
@@ -401,7 +401,7 @@ export const products: Product[] = [
         category: "Mesas",
       },
       {
-        src: "/products/portaVino2.png",
+        src: "/products/portaVino2.webp",
         title: "Mesa Plegable Grande",
         shortDescription: "Tamaño familiar.",
         longDescription:
@@ -422,10 +422,10 @@ export const products: Product[] = [
       "Resistente a la intemperie con cedro rojo y tratamiento UV.",
     longDescription:
       "Mesa de exterior resistente a la intemperie. Cedro rojo con tratamiento UV. Capacidad de 6 personas. Dimensiones: 150cm x 90cm x 75cm.",
-    image: "/products/repisaAdornos_cleaned.png",
+    image: "/products/repisaAdornos_cleaned.webp",
     images: [
       {
-        src: "/products/repisaAdornos_cleaned.png",
+        src: "/products/repisaAdornos_cleaned.webp",
         title: "Mesa Plegable Estándar",
         shortDescription: "Tamaño estándar.",
         longDescription:
@@ -434,7 +434,7 @@ export const products: Product[] = [
         category: "Mesas",
       },
       {
-        src: "/products/repisaAdornos1_cleaned.png",
+        src: "/products/repisaAdornos1_cleaned.webp",
         title: "Mesa Plegable Grande",
         shortDescription: "Tamaño familiar.",
         longDescription:
@@ -443,7 +443,7 @@ export const products: Product[] = [
         category: "Mesas",
       },
       {
-        src: "/products/repisaAdornos2_cleaned.png",
+        src: "/products/repisaAdornos2_cleaned.webp",
         title: "Mesa Plegable Grande",
         shortDescription: "Tamaño familiar.",
         longDescription:
@@ -464,10 +464,10 @@ export const products: Product[] = [
       "Resistente a la intemperie con cedro rojo y tratamiento UV.",
     longDescription:
       "Mesa de exterior resistente a la intemperie. Cedro rojo con tratamiento UV. Capacidad de 6 personas. Dimensiones: 150cm x 90cm x 75cm.",
-    image: "/products/repisaAdornosentera_cleaned.png",
+    image: "/products/repisaAdornosentera_cleaned.webp",
     images: [
       {
-        src: "/products/repisaAdornosentera_cleaned.png",
+        src: "/products/repisaAdornosentera_cleaned.webp",
         title: "Mesa Plegable Estándar",
         shortDescription: "Tamaño estándar.",
         longDescription:
@@ -476,7 +476,7 @@ export const products: Product[] = [
         category: "Mesas",
       },
       {
-        src: "/products/repisaAdornosentera1_cleaned.png",
+        src: "/products/repisaAdornosentera1_cleaned.webp",
         title: "Mesa Plegable Grande",
         shortDescription: "Tamaño familiar.",
         longDescription:
@@ -485,7 +485,7 @@ export const products: Product[] = [
         category: "Mesas",
       },
       {
-        src: "/products/repisaAdornosentera2_cleaned.png",
+        src: "/products/repisaAdornosentera2_cleaned.webp",
         title: "Mesa Plegable Grande",
         shortDescription: "Tamaño familiar.",
         longDescription:
@@ -506,7 +506,7 @@ export const products: Product[] = [
       "Resistente a la intemperie con cedro rojo y tratamiento UV.",
     longDescription:
       "Mesa de exterior resistente a la intemperie. Cedro rojo con tratamiento UV. Capacidad de 6 personas. Dimensiones: 150cm x 90cm x 75cm.",
-    image: "/products/repisadeGafas_cleaned.png",
+    image: "/products/repisadeGafas_cleaned.webp",
 
     rating: 4.6,
     reviews: 15,
@@ -520,7 +520,7 @@ export const products: Product[] = [
       "Resistente a la intemperie con cedro rojo y tratamiento UV.",
     longDescription:
       "Mesa de exterior resistente a la intemperie. Cedro rojo con tratamiento UV. Capacidad de 6 personas. Dimensiones: 150cm x 90cm x 75cm.",
-    image: "/products/repisaNevera_cleaned.png",
+    image: "/products/repisaNevera_cleaned.webp",
 
     rating: 4.6,
     reviews: 15,
@@ -534,7 +534,7 @@ export const products: Product[] = [
       "Resistente a la intemperie con cedro rojo y tratamiento UV.",
     longDescription:
       "Mesa de exterior resistente a la intemperie. Cedro rojo con tratamiento UV. Capacidad de 6 personas. Dimensiones: 150cm x 90cm x 75cm.",
-    image: "/products/repisaParaEquipos_cleaned.png",
+    image: "/products/repisaParaEquipos_cleaned.webp",
 
     rating: 4.6,
     reviews: 15,
@@ -548,7 +548,7 @@ export const products: Product[] = [
       "Resistente a la intemperie con cedro rojo y tratamiento UV.",
     longDescription:
       "Mesa de exterior resistente a la intemperie. Cedro rojo con tratamiento UV. Capacidad de 6 personas. Dimensiones: 150cm x 90cm x 75cm.",
-    image: "/products/reposaObjeto.png",
+    image: "/products/reposaObjeto.webp",
 
     rating: 4.6,
     reviews: 15,
@@ -562,10 +562,10 @@ export const products: Product[] = [
       "Resistente a la intemperie con cedro rojo y tratamiento UV.",
     longDescription:
       "Mesa de exterior resistente a la intemperie. Cedro rojo con tratamiento UV. Capacidad de 6 personas. Dimensiones: 150cm x 90cm x 75cm.",
-    image: "/products/tablaDePicar_cleaned.png",
+    image: "/products/tablaDePicar_cleaned.webp",
     images: [
       {
-        src: "/products/tablaDePicar_cleaned.png",
+        src: "/products/tablaDePicar_cleaned.webp",
         title: "Llavero Home",
         shortDescription: "Diseño clásico de hogar.",
         longDescription:
@@ -574,7 +574,7 @@ export const products: Product[] = [
         category: "Llaveros",
       },
       {
-        src: "/products/tablaDePicar1_cleaned.png",
+        src: "/products/tablaDePicar1_cleaned.webp",
         title: "Llavero Coffee",
         shortDescription: "Para amantes del café.",
         longDescription:
@@ -583,7 +583,7 @@ export const products: Product[] = [
         category: "Llaveros",
       },
       {
-        src: "/products/tablaDePicar2_cleaned.png",
+        src: "/products/tablaDePicar2_cleaned.webp",
         title: "Llavero Casa",
         shortDescription: "Miniatura de casa rústica.",
         longDescription:

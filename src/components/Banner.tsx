@@ -13,7 +13,7 @@ const Banner = () => {
       <div className="banner__overlay" />
       <Link to="/" className="banner__logo-link">
         <img
-          src="/logo/logomf.svg"
+          src="/logo/logomf.webp"
           alt="Logo"
           className="banner__logo"
         />

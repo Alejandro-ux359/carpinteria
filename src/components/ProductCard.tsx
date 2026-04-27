@@ -1,7 +1,6 @@
-import { useState } from "react";
+import { useState, memo } from "react";
 import type { Product } from "../types";
 import StarRating from "./StartRaiting";
-
 
 interface ProductCardProps {
   product: Product;
@@ -11,14 +10,13 @@ interface ProductCardProps {
 
 const WHATSAPP_NUMBER = "5356877959";
 
-const ProductCard = ({ product, index, onSelect }: ProductCardProps) => {
+const ProductCard = memo(({ product, index, onSelect }: ProductCardProps) => {
   const [rating, setRating] = useState(product.rating);
 
   const message = encodeURIComponent(
     `Hola, estoy interesado en: *${product.title}* ($${product.price}). ¿Podrian darme más información?`
   );
   const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
-
 
   return (
     <article
@@ -58,6 +56,6 @@ const ProductCard = ({ product, index, onSelect }: ProductCardProps) => {
       </div>
     </article>
   );
-};
+});
 
 export default ProductCard;

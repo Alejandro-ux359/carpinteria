@@ -11,14 +11,14 @@ const BannerSimple = () => {
   return (
     <section className="banner-simple">
       <img
-        src="/banner/bannerSimple.svg"
+        src="/banner/bannerSimple.webp"
         alt="Catálogo de carpintería"
         className="banner-simple__image"
       />
       <div className="banner-simple__overlay" />
       <Link to="/" className="banner-simple__logo-link">
         <img
-          src="/logo/logomf.svg"
+          src="/logo/logomf.webp"
           alt="Logo"
           className="banner-simple__logo"
         />

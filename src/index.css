@@ -81,7 +81,7 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-image: url("/banner/bannerHome.svg");
+  background-image: url("/banner/bannerHome.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;

@@ -1,7 +1,10 @@
+import { lazy, Suspense } from "react";
 import { BrowserRouter, Routes, Route, Link, useLocation } from "react-router-dom";
-import HomePage from "./pages/HomePage";
-import ProductsPage from "./pages/ProductsPage";
 import WhatsAppButton from "./components/WhatsAppButton";
+
+// Lazy loading — cada página se descarga solo cuando se visita
+const HomePage = lazy(() => import("./pages/HomePage"));
+const ProductsPage = lazy(() => import("./pages/ProductsPage"));
 
 const BackToHome = () => {
   const location = useLocation();
@@ -18,15 +21,31 @@ const BackToHome = () => {
   );
 };
 
+// Loader que se muestra mientras carga la página
+const PageLoader = () => (
+  <div style={{
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "center",
+    height: "100vh",
+    fontFamily: "var(--font-body)",
+    color: "var(--text-muted)",
+    fontSize: "1.1rem"
+  }}>
+    Cargando...
+  </div>
+);
 
 function App() {
   return (
     <BrowserRouter>
       <div className="app">
-        <Routes>
-          <Route path="/" element={<HomePage />} />
-          <Route path="/productos" element={<ProductsPage />} />
-        </Routes>
+        <Suspense fallback={<PageLoader />}>
+          <Routes>
+            <Route path="/" element={<HomePage />} />
+            <Route path="/productos" element={<ProductsPage />} />
+          </Routes>
+        </Suspense>
         <WhatsAppButton />
         <BackToHome />
       </div>
