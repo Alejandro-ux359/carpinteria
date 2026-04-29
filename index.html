@@ -43,21 +43,25 @@
       media="(min-width: 769px)"
     />
 
-    <!-- Datos estructurados — Negocio -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "LocalBusiness",
-        "name": "Madera Fina",
-        "description": "Artesanía en madera hecha a mano. Llaveros, portaobjetos, repisas y más.",
-        "url": "https://maderafina-workshop.web.app",
-        "image": "https://maderafina-workshop.web.app/banner/bannerHome.webp",
-        "priceRange": "$15 - $680",
-        "openingHours": "Mo-Sa 09:00-18:00"
-      }
-    </script>
+   <!-- Datos estructurados — Negocio Local -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Madera Fina",
+  "description": "Artesanía en madera hecha a mano. Llaveros, portaobjetos, repisas y más.",
+  "url": "https://maderafina-workshop.web.app",
+  "image": "https://maderafina-workshop.web.app/banner/bannerHome.webp",
+  "priceRange": "$15 - $680",
+  "openingHours": "Mo-Sa 09:00-18:00",
+  "areaServed": {
+    "@type": "City",
+    "name": "Local"
+  }
+}
+</script>
 
-    <!-- Datos estructurados — Productos -->
+<!-- Datos estructurados — Productos -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -73,7 +77,23 @@
         "name": "Llavero Home",
         "description": "Llavero tallado a mano en madera de cedro. Diseño exclusivo con forma de casa.",
         "image": "https://maderafina-workshop.web.app/products/llaveroHome.webp",
-        "offers": { "@type": "Offer", "price": "15", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "15",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "24" }
       }
     },
@@ -85,7 +105,23 @@
         "name": "Mesa de Centro Rústica",
         "description": "Acabado envejecido con resina epóxica de alta calidad.",
         "image": "https://maderafina-workshop.web.app/products/estante.webp",
-        "offers": { "@type": "Offer", "price": "180", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "180",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "18" }
       }
     },
@@ -97,7 +133,23 @@
         "name": "Mesa Auxiliar de Nogal",
         "description": "Compacta en nogal americano, ideal para espacios reducidos.",
         "image": "https://maderafina-workshop.web.app/products/portaCuchillo.webp",
-        "offers": { "@type": "Offer", "price": "120", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "120",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.3", "reviewCount": "12" }
       }
     },
@@ -109,7 +161,23 @@
         "name": "Mesa de Jardín de Cedro",
         "description": "Resistente a la intemperie con cedro rojo y tratamiento UV.",
         "image": "https://maderafina-workshop.web.app/products/portavino.webp",
-        "offers": { "@type": "Offer", "price": "350", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "350",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "15" }
       }
     },
@@ -121,7 +189,23 @@
         "name": "Mesa Extensible de Roble",
         "description": "Mecanismo oculto, capacidad de 6 a 10 personas.",
         "image": "https://maderafina-workshop.web.app/products/repisa.webp",
-        "offers": { "@type": "Offer", "price": "680", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "680",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "31" }
       }
     },
@@ -133,7 +217,23 @@
         "name": "Mesa de Escritorio Ejecutiva",
         "description": "Caoba con acabado satinado y cajones ocultos.",
         "image": "https://maderafina-workshop.web.app/products/tostonesRellenos.webp",
-        "offers": { "@type": "Offer", "price": "520", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "520",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "20" }
       }
     },
@@ -145,7 +245,23 @@
         "name": "Mesa de Noche Minimalista",
         "description": "Diseño limpio con un cajón y repisa inferior.",
         "image": "https://maderafina-workshop.web.app/products/tostones.webp",
-        "offers": { "@type": "Offer", "price": "95", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "95",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.4", "reviewCount": "9" }
       }
     },
@@ -157,7 +273,23 @@
         "name": "Mesa Plegable de Pino",
         "description": "Multifuncional, perfecta para espacios pequeños.",
         "image": "https://maderafina-workshop.web.app/products/portaMovilCorazon.webp",
-        "offers": { "@type": "Offer", "price": "110", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "110",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.2", "reviewCount": "7" }
       }
     },
@@ -169,7 +301,23 @@
         "name": "Bandeja de Comida Artesanal",
         "description": "Bandeja de madera hecha a mano para servir con estilo.",
         "image": "https://maderafina-workshop.web.app/products/bandejaComida.webp",
-        "offers": { "@type": "Offer", "price": "15", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "15",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "24" }
       }
     },
@@ -181,7 +329,23 @@
         "name": "Cortinero de Madera",
         "description": "Cortinero artesanal en madera seleccionada.",
         "image": "https://maderafina-workshop.web.app/products/cortinero.webp",
-        "offers": { "@type": "Offer", "price": "180", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "180",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "18" }
       }
     },
@@ -193,7 +357,23 @@
         "name": "Cortinero de Adorno",
         "description": "Cortinero decorativo tallado a mano en madera.",
         "image": "https://maderafina-workshop.web.app/products/cortinerodeadorno.webp",
-        "offers": { "@type": "Offer", "price": "120", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "120",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.3", "reviewCount": "12" }
       }
     },
@@ -205,7 +385,23 @@
         "name": "Cortinero Hoja de Madera",
         "description": "Cortinero con diseño de hoja artesanal.",
         "image": "https://maderafina-workshop.web.app/products/cortineroHoja.webp",
-        "offers": { "@type": "Offer", "price": "350", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "350",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "15" }
       }
     },
@@ -217,7 +413,23 @@
         "name": "Hilo y Aguja de Madera",
         "description": "Set de costura artesanal en madera.",
         "image": "https://maderafina-workshop.web.app/products/hiloAguja.webp",
-        "offers": { "@type": "Offer", "price": "680", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "680",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "31" }
       }
     },
@@ -229,7 +441,23 @@
         "name": "Porta Móvil de Madera",
         "description": "Soporte para celular hecho a mano en madera.",
         "image": "https://maderafina-workshop.web.app/products/portaMovil.webp",
-        "offers": { "@type": "Offer", "price": "520", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "520",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "20" }
       }
     },
@@ -241,7 +469,23 @@
         "name": "Porta Móvil Vacío",
         "description": "Porta móvil minimalista en madera natural.",
         "image": "https://maderafina-workshop.web.app/products/portamovilVacio.webp",
-        "offers": { "@type": "Offer", "price": "95", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "95",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.4", "reviewCount": "9" }
       }
     },
@@ -253,7 +497,23 @@
         "name": "Porta Vino de Madera",
         "description": "Porta vino artesanal tallado en madera.",
         "image": "https://maderafina-workshop.web.app/products/portaVinodetras.webp",
-        "offers": { "@type": "Offer", "price": "110", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "110",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.2", "reviewCount": "7" }
       }
     },
@@ -265,7 +525,23 @@
         "name": "Repisa con Adornos",
         "description": "Repisa de madera con espacio para adornos.",
         "image": "https://maderafina-workshop.web.app/products/repisaAdornos_cleaned.webp",
-        "offers": { "@type": "Offer", "price": "350", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "350",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "15" }
       }
     },
@@ -277,7 +553,23 @@
         "name": "Repisa Entera con Adornos",
         "description": "Repisa completa de madera para decoración.",
         "image": "https://maderafina-workshop.web.app/products/repisaAdornosentera_cleaned.webp",
-        "offers": { "@type": "Offer", "price": "350", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "350",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "15" }
       }
     },
@@ -289,7 +581,23 @@
         "name": "Repisa para Gafas",
         "description": "Repisa de madera para guardar gafas.",
         "image": "https://maderafina-workshop.web.app/products/repisadeGafas_cleaned.webp",
-        "offers": { "@type": "Offer", "price": "350", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "350",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "15" }
       }
     },
@@ -301,7 +609,23 @@
         "name": "Repisa Nevera",
         "description": "Repisa de madera decorativa tipo nevera.",
         "image": "https://maderafina-workshop.web.app/products/repisaNevera_cleaned.webp",
-        "offers": { "@type": "Offer", "price": "350", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "350",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "15" }
       }
     },
@@ -313,7 +637,23 @@
         "name": "Repisa para Equipos",
         "description": "Repisa de madera para equipos electrónicos.",
         "image": "https://maderafina-workshop.web.app/products/repisaParaEquipos_cleaned.webp",
-        "offers": { "@type": "Offer", "price": "350", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "350",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "15" }
       }
     },
@@ -325,7 +665,23 @@
         "name": "Reposa Objeto de Madera",
         "description": "Reposa objeto artesanal en madera fina.",
         "image": "https://maderafina-workshop.web.app/products/reposaObjeto.webp",
-        "offers": { "@type": "Offer", "price": "350", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "350",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "15" }
       }
     },
@@ -337,13 +693,30 @@
         "name": "Tabla de Picar Artesanal",
         "description": "Tabla de picar hecha a mano en madera seleccionada.",
         "image": "https://maderafina-workshop.web.app/products/tablaDePicar_cleaned.webp",
-        "offers": { "@type": "Offer", "price": "350", "priceCurrency": "CUP" },
+        "brand": { "@type": "Brand", "name": "Madera Fina" },
+        "offers": {
+          "@type": "Offer",
+          "price": "350",
+          "priceCurrency": "CUP",
+          "availability": "https://schema.org/PreOrder",
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "CUP" },
+            "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "CU" }
+          },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "CU",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
+        },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "15" }
       }
     }
   ]
 }
 </script>
+
 
   </head>
   <body>
