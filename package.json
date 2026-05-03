@@ -13,7 +13,7 @@
     "@fontsource/dm-sans": "^5.2.8",
     "@fontsource/playfair-display": "^5.2.8",
     "firebase": "^12.12.1",
-    "firebase-tools": "^15.15.0",
+    "firebase-tools": "^15.16.0",
     "react": "^19.2.5",
     "react-dom": "^19.2.5",
     "react-router-dom": "^7.14.2"
