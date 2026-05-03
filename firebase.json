@@ -26,7 +26,7 @@
         ]
       },
       {
-        "source": "/sitemap.xml",
+        "source": "/sitemap-maderafina.xml",
         "headers": [
           {
             "key": "Content-Type",
@@ -55,8 +55,8 @@
     ],
     "rewrites": [
       {
-        "source": "/sitemap.xml",
-        "destination": "/sitemap.xml"
+        "source": "/sitemap-maderafina.xml",
+        "destination": "/sitemap-maderafina.xml"
       },
       {
         "source": "/robots.txt",
