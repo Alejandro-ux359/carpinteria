@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://maderafina-workshop.web.app/sitemap-maderafina.xml
+Sitemap: https://maderafina-workshop.web.app/smap.xml
